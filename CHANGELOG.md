@@ -1,3 +1,14 @@
+## 1.0.0
+Moves the package to DGA's new icon library ("Icons - Platforms Code (Community)"). See "Migrating from 0.x" in the README.
+
+* **Breaking Change**: `SDGAIconsStroke` and `SDGAIconsSolid` constants are plain `IconData`; use them with Flutter's `Icon` widget.
+* **Breaking Change**: Stroke and Solid icons are regenerated from the new DGA library. Most icons were redesigned by DGA, so they look different.
+* **New**: 4,407 icons (about 400 new, including Saudi Culture icons).
+* **New**: Doc comments show each icon's preview, DGA category and search keywords.
+* **Breaking Change**: Removed `SDGAIconsBulk`, `SDGAIconsDuotone`, `SDGAIconsTwotone`, `SDGAIconsSharpSolid` and `SDGAIconsSharpStroke` (DGA no longer provides these styles), and `SDGAIcon`, `SDGAIconData` and `SDGAToneIconData`. Stay on 0.1.1 if you need them.
+* **Breaking Change**: Removed 23 Stroke/Solid icons that are no longer in the DGA library (e.g. `church`, `dirham`, `piggyBank`; full list in the README). Every other 0.x name is kept.
+* **Example**: Rewritten for Stroke/Solid, grouped by DGA category, with keyword search.
+
 ## 0.1.1
 * **Fix**: Fixed an issue where tone icons were not rendering correctly.
 

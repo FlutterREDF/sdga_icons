@@ -1,24 +1,14 @@
 name: sdga_icons
-description: A flutter icon package that contains +4000 icons in 7 variants, used by the Saudi Digital Government Authority (SDGA).
-version: 0.1.1
+description: The Saudi Digital Government Authority (DGA) icon library for Flutter. +4,400 icons in Stroke and Solid styles, usable with Flutter's Icon widget.
+version: 1.0.0
 maintainer: OGhareeb
 homepage: https://design.dga.gov.sa/guidelines/foundation/iconography
 repository: https://github.com/FlutterREDF/sdga_icons
 screenshots:
-  - description: Bulk Icons
-    path: screens/screenshot_bulk.png
-  - description: Duotone Icons
-    path: screens/screenshot_duotone.png
-  - description: Twotone Icons
-    path: screens/screenshot_twotone.png
-  - description: Solid Icons
-    path: screens/screenshot_solid.png
   - description: Stroke Icons
     path: screens/screenshot_stroke.png
-  - description: Sharp Solid Icons
-    path: screens/screenshot_sharp_solid.png
-  - description: Sharp Stroke Icons
-    path: screens/screenshot_sharp_stroke.png
+  - description: Solid Icons
+    path: screens/screenshot_solid.png
 
 environment:
   sdk: ">=3.0.0 <4.0.0"
@@ -35,31 +25,11 @@ dev_dependencies:
 
 flutter:
   fonts:
-    - family: SDGAIconsBulk
-      fonts:
-        - asset: lib/fonts/SDGAIconsBulk.ttf
-          weight: 400
-    - family: SDGAIconsDuotone
-      fonts:
-        - asset: lib/fonts/SDGAIconsDuotone.ttf
-          weight: 400
-    - family: SDGAIconsSharpSolid
-      fonts:
-        - asset: lib/fonts/SDGAIconsSharpSolid.ttf
-          weight: 400
-    - family: SDGAIconsSharpStroke
-      fonts:
-        - asset: lib/fonts/SDGAIconsSharpStroke.ttf
-          weight: 400
-    - family: SDGAIconsSolid
-      fonts:
-        - asset: lib/fonts/SDGAIconsSolid.ttf
-          weight: 400
     - family: SDGAIconsStroke
       fonts:
         - asset: lib/fonts/SDGAIconsStroke.ttf
           weight: 400
-    - family: SDGAIconsTwotone
+    - family: SDGAIconsSolid
       fonts:
-        - asset: lib/fonts/SDGAIconsTwotone.ttf
+        - asset: lib/fonts/SDGAIconsSolid.ttf
           weight: 400
