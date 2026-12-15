@@ -1,74 +1,93 @@
 # sdga_icons
 
-This repository provides a collection of +4000 icons used by the Saudi Digital Government Authority (SDGA), based on the [HugeIcons](https://hugeicons.com/) icon library. These icons are designed to maintain visual consistency and enhance the user experience.
+The icon library of the Saudi Digital Government Authority (DGA) for Flutter: more than 4,400 icons, each in
+a **Stroke** and a **Solid** style, generated from DGA's Figma library
+["Icons - Platforms Code (Community)"](https://design.dga.gov.sa/guidelines/foundation/iconography).
 
-Each icon in the collection has 7 variants:
-* Bulk
-* DuoTone
-* TwoTone
-* Solid
-* Stroke
-* Sharp Solid
-* Sharp Stroke
+## Screenshots
 
-## ScreenShots
-
-![Screenshot Bulk](/screens/screenshot_bulk.png)
-![Screenshot Duotone](/screens/screenshot_duotone.png)
-![Screenshot Twotone](/screens/screenshot_twotone.png)
-![Screenshot Solid](/screens/screenshot_solid.png)
-![Screenshot Stroke](/screens/screenshot_stroke.png)
-![Screenshot Sharp Solid](/screens/screenshot_sharp_solid.png)
-![Screenshot Sharp Stroke](/screens/screenshot_sharp_stroke.png)
+![Stroke icons](https://raw.githubusercontent.com/FlutterREDF/sdga_icons/main/screens/screenshot_stroke.png)
+![Solid icons](https://raw.githubusercontent.com/FlutterREDF/sdga_icons/main/screens/screenshot_solid.png)
 
 ## Installation
 
-In the dependencies: section of your `pubspec.yaml`, add the following line:
-
 ```yaml
-sdga_icons: <latest_version>
+dependencies:
+  sdga_icons: ^1.0.0
 ```
 
 ## Usage
 
-### `SDGAIcon` Widget
+Every icon is a plain `IconData`, so use it with Flutter's own `Icon` widget, or anywhere that takes an `IconData`:
+
 ```dart
-// import the package
 import 'package:sdga_icons/sdga_icons.dart';
 
-// Show the smile icon in its bulk variant.
-SDGAIcon(
-  SDGAIconsBulk.smile,
-  semanticLabel: 'Smile',
-),
-```
-You could use any property of the [`Icon widget`](https://api.flutter.dev/flutter/widgets/Icon-class.html) to personalize the icon.
+const Icon(SDGAIconsStroke.home01, semanticLabel: 'Home');
+const Icon(SDGAIconsSolid.home01, color: Color(0xFF1B8354), size: 32);
 
-Choose the desired icon variant by using one of these classes:
-* `SDGAIconsBulk`
-* `SDGAIconsDuotone`
-* `SDGAIconsSharpSolid`
-* `SDGAIconsSharpStroke`
-* `SDGAIconsSolid`
-* `SDGAIconsStroke`
-* `SDGAIconsTwotone`
-
-
-### Flutter `Icon` Widget
-You can also use the native flutter `Icon()` widget by passing the underlying `.data` property of any `SDGAIcons` value.
-
-```dart
-Icon(SDGAIconsSolid.smile.data), // Smile Icon
+IconButton(icon: const Icon(SDGAIconsStroke.search01), onPressed: search);
 ```
 
-> NOTE: Due to some limitations with the flutter `Icon` widget when you pass any **`Bulk`**, **`Duotone`** or **`Twotone`** icon it will only render part of the icon, because these variants are split into 2 icons. For these cases, prefer to use our custom `SDGAIcon` widget that works the same as `Icon` and supports these variants natively.
+Both classes have the same names, so switching style is a class swap.
 
-## Example App
-You can see all the icons and variants within the example app.
-Just clone the repository and run the example project within the repository
-Or use the following commands:
+### Finding an icon
+
+- Names follow the Figma file: `home-01` is `home01`, `arrow-left-01` is `arrowLeft01`. A leading number is
+  spelled out: `3d-move` is `threeDMove`, `7z-01` is `sevenZ01`.
+- Each constant's doc comment shows a preview of the icon, its DGA category and its search keywords, so your IDE's
+  hover and autocomplete help you pick.
+- The [example app](#example-app) lists every icon by DGA category, with search. Tap an icon to copy its name.
+
+### Tree shaking
+
+Icon fonts are tree-shaken in release builds (`flutter build apk`, `ios`, `web`, …): only the icons you
+reference ship with your app. For that, refer to icons as constants (`SDGAIconsStroke.home01`), not through
+dynamic lookups.
+
+## Migrating from 0.x
+
+1.0.0 moves the package to DGA's new icon library. Most apps only need the first step.
+
+1. **The icon constants are `IconData` now.** Use Flutter's `Icon` instead of `SDGAIcon`, and drop `.data`:
+
+   ```dart
+   // 0.x
+   SDGAIcon(SDGAIconsStroke.home01)
+   Icon(SDGAIconsStroke.home01.data)
+
+   // 1.0.0
+   Icon(SDGAIconsStroke.home01)
+   ```
+
+   `SDGAIcon`, `SDGAIconData` and `SDGAToneIconData` are removed: replace `SDGAIcon(...)` with `Icon(...)`,
+   remove `.data`, and change variables typed `SDGAIconData` to `IconData`.
+
+2. **Icons look different.** DGA redesigned most icons in the new library, so expect visual changes even where
+   the name is the same. Check your screens (and update golden files).
+
+3. **Bulk, Duotone, Twotone, Sharp Solid and Sharp Stroke are removed.** DGA no longer provides these styles.
+   Move to `SDGAIconsStroke` or `SDGAIconsSolid`.
+
+4. **23 icons were removed** because they are no longer in the DGA library: `angryBird`, `bedug01`,
+   `bedug02`, `bitcoinPiggyBank`, `boxer`, `burjAlArab`, `church`, `diaper`, `dirham`, `ketupat`,
+   `mailDownload02`, `piggyBank`, `poop`, `sheriff02`, `shortsPants`, `tankTop`, `tinder`, `tinderSquare`,
+   `underpants01`, `underpants02`, `underpants03`, `webflowEllipse`, `webflowRectangle`.
+   Pick a replacement in the [example app](#example-app). Every other 0.x name still exists.
+
+5. **About 400 new icons**, including a Saudi Culture category.
+
+If you need the old designs or styles, stay on `sdga_icons: ^0.1.1`.
+
+## Example app
+
 ```bash
+git clone https://github.com/FlutterREDF/sdga_icons.git
 cd sdga_icons/example
-flutter pub get
 flutter run
 ```
+
+## Regenerating the icons
+
+The fonts and classes are generated from the DGA Figma export. See
+[tool/README.md](https://github.com/FlutterREDF/sdga_icons/blob/main/tool/README.md) in the repository.
