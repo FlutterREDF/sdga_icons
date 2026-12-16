@@ -2,7 +2,7 @@
 
 The icon library of the Saudi Digital Government Authority (DGA) for Flutter: more than 4,400 icons, each in
 a **Stroke** and a **Solid** style, generated from DGA's Figma library
-["Icons - Platforms Code (Community)"](https://design.dga.gov.sa/guidelines/foundation/iconography).
+["Icons - Platforms Code (Community)"](https://design.dga.gov.sa/guidelines/foundations/iconography).
 
 ## Screenshots
 
