@@ -990,16 +990,24 @@ class SDGAIconsStroke {
   /// ![airplane-landing-01](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/airplane-landing-01.png)
   ///
   /// Category: Travel. Keywords: airplane-landing icon, landing-plane, arrival-plane, touchdown-aircraft, lander-jet, descent-flight, approach-aircraft, landfall-plane, touch-down jet, final-descent, touchdown-jet, landing-aircraft, arrival-jet.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData airplaneLanding01 = IconData(0xE044,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `airplane-landing-02` icon, Stroke style.
   ///
   /// ![airplane-landing-02](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/airplane-landing-02.png)
   ///
   /// Category: Travel. Keywords: airplane-landing icon, landing-plane, arrival-plane, touchdown-aircraft, lander-jet, descent-flight, approach-aircraft, landfall-plane, touch-down jet, final-descent, touchdown-jet, landing-aircraft, arrival-jet.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData airplaneLanding02 = IconData(0xE045,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `airplane-mode` icon, Stroke style.
   ///
@@ -1030,16 +1038,24 @@ class SDGAIconsStroke {
   /// ![airplane-take-off-01](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/airplane-take-off-01.png)
   ///
   /// Category: Travel. Keywords: airplane-take-off icon, flight-departure, jet-launch, aircraft-takeoff, flying-start, departure-plane, lift-off, soaring-jet, air-travel-begin, departure-flight.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData airplaneTakeOff01 = IconData(0xE048,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `airplane-take-off-02` icon, Stroke style.
   ///
   /// ![airplane-take-off-02](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/airplane-take-off-02.png)
   ///
   /// Category: Travel. Keywords: airplane-take-off icon, flight-departure, jet-launch, aircraft-takeoff, flying-start, departure-plane, lift-off, soaring-jet, air-travel-begin, departure-flight.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData airplaneTakeOff02 = IconData(0xE049,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `airplay-line` icon, Stroke style.
   ///
@@ -2006,32 +2022,48 @@ class SDGAIconsStroke {
   /// ![arrow-down-left-01](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/arrow-down-left-01.png)
   ///
   /// Category: Arrows. Keywords: down-left arrow, diagonal down arrow, southwestern arrow, lower-left pointing arrow, descending left arrow.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData arrowDownLeft01 = IconData(0xE0B2,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `arrow-down-left-02` icon, Stroke style.
   ///
   /// ![arrow-down-left-02](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/arrow-down-left-02.png)
   ///
   /// Category: Arrows.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData arrowDownLeft02 = IconData(0xE0B3,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `arrow-down-right-01` icon, Stroke style.
   ///
   /// ![arrow-down-right-01](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/arrow-down-right-01.png)
   ///
   /// Category: Arrows. Keywords: lower right direction arrow, Diagonal descent arrow.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData arrowDownRight01 = IconData(0xE0B4,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `arrow-down-right-02` icon, Stroke style.
   ///
   /// ![arrow-down-right-02](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/arrow-down-right-02.png)
   ///
   /// Category: Arrows.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData arrowDownRight02 = IconData(0xE0B5,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `arrow-expand` icon, Stroke style.
   ///
@@ -2086,48 +2118,72 @@ class SDGAIconsStroke {
   /// ![arrow-left-01](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/arrow-left-01.png)
   ///
   /// Category: Arrows. Keywords: left-arrow, back-arrow, arrow, leftward indicator, go back, back navigation symbol.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData arrowLeft01 = IconData(0xE0BC,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `arrow-left-02` icon, Stroke style.
   ///
   /// ![arrow-left-02](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/arrow-left-02.png)
   ///
   /// Category: Arrows. Keywords: left arrow, back arrow, previous arrow, navigate left, return arrow, backward arrow.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData arrowLeft02 = IconData(0xE0BD,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `arrow-left-03` icon, Stroke style.
   ///
   /// ![arrow-left-03](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/arrow-left-03.png)
   ///
   /// Category: Arrows. Keywords: arrow-to-left, leftward arrow, back arrow, navigate left.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData arrowLeft03 = IconData(0xE0BE,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `arrow-left-04` icon, Stroke style.
   ///
   /// ![arrow-left-04](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/arrow-left-04.png)
   ///
   /// Category: Arrows.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData arrowLeft04 = IconData(0xE0BF,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `arrow-left-05` icon, Stroke style.
   ///
   /// ![arrow-left-05](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/arrow-left-05.png)
   ///
   /// Category: Arrows.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData arrowLeft05 = IconData(0xE0C0,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `arrow-left-double` icon, Stroke style.
   ///
   /// ![arrow-left-double](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/arrow-left-double.png)
   ///
   /// Category: Arrows. Keywords: Arrow-left-double, Double-left-arrow, Backward-arrow, Reverse-arrow, Leftward-arrow, Undo-arrow, Previous-arrow, Retreat-arrow, Dual-left-arrow, Recede-arrow, Backtrack-arrow, Double-back-arrow.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData arrowLeftDouble = IconData(0xE0C1,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `arrow-left-right` icon, Stroke style.
   ///
@@ -2206,48 +2262,72 @@ class SDGAIconsStroke {
   /// ![arrow-right-01](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/arrow-right-01.png)
   ///
   /// Category: Arrows. Keywords: right-arrow, next-arrow, navigate-right, move-forward, right-direction.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData arrowRight01 = IconData(0xE0CB,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `arrow-right-02` icon, Stroke style.
   ///
   /// ![arrow-right-02](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/arrow-right-02.png)
   ///
   /// Category: Arrows. Keywords: arrow, next-arrow, move-right, navigate-right, right-direction.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData arrowRight02 = IconData(0xE0CC,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `arrow-right-03` icon, Stroke style.
   ///
   /// ![arrow-right-03](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/arrow-right-03.png)
   ///
   /// Category: Arrows. Keywords: Arrow-to-right, Right direction, Next, Navigate right, Move right, Advance, Right arrow, Progress, Go forward, Forward arrow, Right shift, Right move, Right-way, Arrow forward, Forward motion, Right glide, Right path, Right journey, Right route, Right trail, Right trek, Right course, Right advance, Right march, Right step.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData arrowRight03 = IconData(0xE0CD,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `arrow-right-04` icon, Stroke style.
   ///
   /// ![arrow-right-04](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/arrow-right-04.png)
   ///
   /// Category: Arrows.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData arrowRight04 = IconData(0xE0CE,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `arrow-right-05` icon, Stroke style.
   ///
   /// ![arrow-right-05](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/arrow-right-05.png)
   ///
   /// Category: Arrows.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData arrowRight05 = IconData(0xE0CF,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `arrow-right-double` icon, Stroke style.
   ///
   /// ![arrow-right-double](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/arrow-right-double.png)
   ///
   /// Category: Arrows. Keywords: Arrow-right-double, Double-right-arrow, Forward-double-arrow, Right-arrow-twin, Dual-arrow-right, Paired-arrow-forward, Twin-arrow-right, Double-forward-arrow, Double-arrow-to-right, Arrow-right-pair.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData arrowRightDouble = IconData(0xE0D0,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `arrow-shrink` icon, Stroke style.
   ///
@@ -2278,8 +2358,12 @@ class SDGAIconsStroke {
   /// ![arrow-turn-backward](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/arrow-turn-backward.png)
   ///
   /// Category: Arrows. Keywords: Arrow-turn-backward, Rewind-arrow, Reverse-arrow, Back-arrow, U-turn-arrow, Left-turn-arrow, Retro-arrow, Revert-arrow, Backward-pointing-arrow, Return-arrow.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData arrowTurnBackward = IconData(0xE0D4,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `arrow-turn-down` icon, Stroke style.
   ///
@@ -2294,8 +2378,12 @@ class SDGAIconsStroke {
   /// ![arrow-turn-forward](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/arrow-turn-forward.png)
   ///
   /// Category: Arrows. Keywords: Arrow-turn-forward, Forward-arrow, Next-arrow, Proceed-arrow, Advance-arrow, Navigate-arrow, Move-forward, Progress-arrow, Step-forward, Continue-arrow, Onward-arrow, Shift-ahead, Propel-arrow, Go-forward.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData arrowTurnForward = IconData(0xE0D6,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `arrow-turn-up` icon, Stroke style.
   ///
@@ -2366,32 +2454,48 @@ class SDGAIconsStroke {
   /// ![arrow-up-left-01](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/arrow-up-left-01.png)
   ///
   /// Category: Arrows. Keywords: diagonal-arrow-up-left, upper-left-arrow, leftward-up-arrow, diagonal-up-left-arrow.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData arrowUpLeft01 = IconData(0xE0DF,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `arrow-up-left-02` icon, Stroke style.
   ///
   /// ![arrow-up-left-02](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/arrow-up-left-02.png)
   ///
   /// Category: Arrows.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData arrowUpLeft02 = IconData(0xE0E0,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `arrow-up-right-01` icon, Stroke style.
   ///
   /// ![arrow-up-right-01](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/arrow-up-right-01.png)
   ///
   /// Category: Arrows. Keywords: up right arrow, upward diagonal arrow, diagonal up arrow, upper right direction arrow.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData arrowUpRight01 = IconData(0xE0E1,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `arrow-up-right-02` icon, Stroke style.
   ///
   /// ![arrow-up-right-02](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/arrow-up-right-02.png)
   ///
   /// Category: Arrows.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData arrowUpRight02 = IconData(0xE0E2,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `arrow-vertical` icon, Stroke style.
   ///
@@ -4918,8 +5022,12 @@ class SDGAIconsStroke {
   /// ![bubble-chat-question](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/bubble-chat-question.png)
   ///
   /// Category: Communication.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData bubbleChatQuestion = IconData(0xE20E,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `bubble-chat-search` icon, Stroke style.
   ///
@@ -6598,8 +6706,12 @@ class SDGAIconsStroke {
   /// ![chart-decrease](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/chart-decrease.png)
   ///
   /// Category: Business. Keywords: report, overview, dashboard, bar, graph, chart.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData chartDecrease = IconData(0xE2C3,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `chart-down` icon, Stroke style.
   ///
@@ -6638,8 +6750,12 @@ class SDGAIconsStroke {
   /// ![chart-increase](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/chart-increase.png)
   ///
   /// Category: Business.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData chartIncrease = IconData(0xE2C7,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `chart-line-data-01` icon, Stroke style.
   ///
@@ -7166,16 +7282,24 @@ class SDGAIconsStroke {
   /// ![circle-arrow-down-left](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/circle-arrow-down-left.png)
   ///
   /// Category: Arrows.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData circleArrowDownLeft = IconData(0xE303,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `circle-arrow-down-right` icon, Stroke style.
   ///
   /// ![circle-arrow-down-right](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/circle-arrow-down-right.png)
   ///
   /// Category: Arrows.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData circleArrowDownRight = IconData(0xE304,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `circle-arrow-expand-01` icon, Stroke style.
   ///
@@ -7206,32 +7330,48 @@ class SDGAIconsStroke {
   /// ![circle-arrow-left-01](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/circle-arrow-left-01.png)
   ///
   /// Category: Arrows. Keywords: Arrow-left, Left-Arrow, Back-Arrow, Arrow, Leftward Indicator, Go Back, Back Navigation Symbol, Circle arrow left.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData circleArrowLeft01 = IconData(0xE308,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `circle-arrow-left-02` icon, Stroke style.
   ///
   /// ![circle-arrow-left-02](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/circle-arrow-left-02.png)
   ///
   /// Category: Arrows.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData circleArrowLeft02 = IconData(0xE309,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `circle-arrow-left-03` icon, Stroke style.
   ///
   /// ![circle-arrow-left-03](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/circle-arrow-left-03.png)
   ///
   /// Category: Arrows.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData circleArrowLeft03 = IconData(0xE30A,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `circle-arrow-left-double` icon, Stroke style.
   ///
   /// ![circle-arrow-left-double](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/circle-arrow-left-double.png)
   ///
   /// Category: Arrows.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData circleArrowLeftDouble = IconData(0xE30B,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `circle-arrow-left-right` icon, Stroke style.
   ///
@@ -7310,32 +7450,48 @@ class SDGAIconsStroke {
   /// ![circle-arrow-right-01](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/circle-arrow-right-01.png)
   ///
   /// Category: Arrows. Keywords: Arrow-right, Right-arrow, Next-arrow, Go-ahead-arrow, Navigate-right, Move-forward, Right-direction, Circle arrow.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData circleArrowRight01 = IconData(0xE315,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `circle-arrow-right-02` icon, Stroke style.
   ///
   /// ![circle-arrow-right-02](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/circle-arrow-right-02.png)
   ///
   /// Category: Arrows.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData circleArrowRight02 = IconData(0xE316,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `circle-arrow-right-03` icon, Stroke style.
   ///
   /// ![circle-arrow-right-03](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/circle-arrow-right-03.png)
   ///
   /// Category: Arrows.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData circleArrowRight03 = IconData(0xE317,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `circle-arrow-right-double` icon, Stroke style.
   ///
   /// ![circle-arrow-right-double](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/circle-arrow-right-double.png)
   ///
   /// Category: Arrows.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData circleArrowRightDouble = IconData(0xE318,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `circle-arrow-shrink-01` icon, Stroke style.
   ///
@@ -7398,16 +7554,24 @@ class SDGAIconsStroke {
   /// ![circle-arrow-up-left](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/circle-arrow-up-left.png)
   ///
   /// Category: Arrows.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData circleArrowUpLeft = IconData(0xE320,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `circle-arrow-up-right` icon, Stroke style.
   ///
   /// ![circle-arrow-up-right](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/circle-arrow-up-right.png)
   ///
   /// Category: Arrows.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData circleArrowUpRight = IconData(0xE321,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `circle-arrow-vertical` icon, Stroke style.
   ///
@@ -10150,32 +10314,48 @@ class SDGAIconsStroke {
   /// ![direction-left-01](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/direction-left-01.png)
   ///
   /// Category: Maps. Keywords: Direction, Destination.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData directionLeft01 = IconData(0xE461,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `direction-left-02` icon, Stroke style.
   ///
   /// ![direction-left-02](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/direction-left-02.png)
   ///
   /// Category: Maps. Keywords: Direction, Destination.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData directionLeft02 = IconData(0xE462,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `direction-right-01` icon, Stroke style.
   ///
   /// ![direction-right-01](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/direction-right-01.png)
   ///
   /// Category: Maps. Keywords: Direction, Destination.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData directionRight01 = IconData(0xE463,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `direction-right-02` icon, Stroke style.
   ///
   /// ![direction-right-02](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/direction-right-02.png)
   ///
   /// Category: Maps. Keywords: Direction, Destination.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData directionRight02 = IconData(0xE464,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `directions-01` icon, Stroke style.
   ///
@@ -14430,16 +14610,24 @@ class SDGAIconsStroke {
   /// ![help-circle](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/help-circle.png)
   ///
   /// Category: Alerts. Keywords: help-circle, help, questions.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData helpCircle = IconData(0xE656,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `help-square` icon, Stroke style.
   ///
   /// ![help-square](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/help-square.png)
   ///
   /// Category: Alerts. Keywords: help-square, help, Questions.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData helpSquare = IconData(0xE657,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `hexagon` icon, Stroke style.
   ///
@@ -16470,16 +16658,24 @@ class SDGAIconsStroke {
   /// ![label](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/label.png)
   ///
   /// Category: Saved. Keywords: Label, tag.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData label = IconData(0xE735,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `label-important` icon, Stroke style.
   ///
   /// ![label-important](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/label-important.png)
   ///
   /// Category: Saved. Keywords: Label important, tag, important.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData labelImportant = IconData(0xE736,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `labor` icon, Stroke style.
   ///
@@ -17350,8 +17546,12 @@ class SDGAIconsStroke {
   /// ![link-backward](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/link-backward.png)
   ///
   /// Category: Links. Keywords: link-backward-icon, back-arrow, return-arrow, previous-link, reverse-link, backward-navigation.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData linkBackward = IconData(0xE7A2,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `link-circle` icon, Stroke style.
   ///
@@ -17374,8 +17574,12 @@ class SDGAIconsStroke {
   /// ![link-forward](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/link-forward.png)
   ///
   /// Category: Links. Keywords: link-forward-icon, forward-arrow, next-page, proceed, navigate, advance, move-ahead, jump, go-forward, arrow-right, direct-link, onward, follow, progress-arrow, continue, onward-arrow, link-to-next.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData linkForward = IconData(0xE7A5,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `link-square-01` icon, Stroke style.
   ///
@@ -17422,8 +17626,12 @@ class SDGAIconsStroke {
   /// ![list-view](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/list-view.png)
   ///
   /// Category: Editing.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData listView = IconData(0xE7AB,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `litecoin` icon, Stroke style.
   ///
@@ -18366,32 +18574,48 @@ class SDGAIconsStroke {
   /// ![mail-reply-01](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/mail-reply-01.png)
   ///
   /// Category: Communication.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData mailReply01 = IconData(0xE81B,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `mail-reply-02` icon, Stroke style.
   ///
   /// ![mail-reply-02](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/mail-reply-02.png)
   ///
   /// Category: Communication.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData mailReply02 = IconData(0xE81C,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `mail-reply-all-01` icon, Stroke style.
   ///
   /// ![mail-reply-all-01](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/mail-reply-all-01.png)
   ///
   /// Category: Communication.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData mailReplyAll01 = IconData(0xE81D,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `mail-reply-all-02` icon, Stroke style.
   ///
   /// ![mail-reply-all-02](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/mail-reply-all-02.png)
   ///
   /// Category: Communication.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData mailReplyAll02 = IconData(0xE81E,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `mail-search-01` icon, Stroke style.
   ///
@@ -18430,16 +18654,24 @@ class SDGAIconsStroke {
   /// ![mail-send-01](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/mail-send-01.png)
   ///
   /// Category: Communication.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData mailSend01 = IconData(0xE823,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `mail-send-02` icon, Stroke style.
   ///
   /// ![mail-send-02](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/mail-send-02.png)
   ///
   /// Category: Communication.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData mailSend02 = IconData(0xE824,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `mail-setting-01` icon, Stroke style.
   ///
@@ -19486,8 +19718,12 @@ class SDGAIconsStroke {
   /// ![message-question](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/message-question.png)
   ///
   /// Category: Communication.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData messageQuestion = IconData(0xE897,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `message-search-01` icon, Stroke style.
   ///
@@ -22286,16 +22522,24 @@ class SDGAIconsStroke {
   /// ![paragraph-bullets-point-01](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/paragraph-bullets-point-01.png)
   ///
   /// Category: Editing.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData paragraphBulletsPoint01 = IconData(0xE9DF,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `paragraph-bullets-point-02` icon, Stroke style.
   ///
   /// ![paragraph-bullets-point-02](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/paragraph-bullets-point-02.png)
   ///
   /// Category: Editing.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData paragraphBulletsPoint02 = IconData(0xE9E0,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `paragraph-spacing` icon, Stroke style.
   ///
@@ -24806,24 +25050,36 @@ class SDGAIconsStroke {
   /// ![redo](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/redo.png)
   ///
   /// Category: Editing.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData redo = IconData(0xF0DF,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `redo-02` icon, Stroke style.
   ///
   /// ![redo-02](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/redo-02.png)
   ///
   /// Category: Editing.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData redo02 = IconData(0xF0E0,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `redo-03` icon, Stroke style.
   ///
   /// ![redo-03](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/redo-03.png)
   ///
   /// Category: Editing.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData redo03 = IconData(0xF0E1,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `reflex` icon, Stroke style.
   ///
@@ -26558,8 +26814,12 @@ class SDGAIconsStroke {
   /// ![send-to-mobile](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/send-to-mobile.png)
   ///
   /// Category: Electronics.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData sendToMobile = IconData(0xEBBB,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `sending-order` icon, Stroke style.
   ///
@@ -28270,16 +28530,24 @@ class SDGAIconsStroke {
   /// ![sorting-04](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/sorting-04.png)
   ///
   /// Category: Filter & Sort. Keywords: sort, sort by, sorting.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData sorting04 = IconData(0xEC7F,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `sorting-05` icon, Stroke style.
   ///
   /// ![sorting-05](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/sorting-05.png)
   ///
   /// Category: Filter & Sort. Keywords: sort, sort by, sorting.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData sorting05 = IconData(0xEC80,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `sorting-1-9` icon, Stroke style.
   ///
@@ -28646,16 +28914,24 @@ class SDGAIconsStroke {
   /// ![square-arrow-down-left](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/square-arrow-down-left.png)
   ///
   /// Category: Arrows.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData squareArrowDownLeft = IconData(0xECAD,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `square-arrow-down-right` icon, Stroke style.
   ///
   /// ![square-arrow-down-right](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/square-arrow-down-right.png)
   ///
   /// Category: Arrows.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData squareArrowDownRight = IconData(0xECAE,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `square-arrow-expand-01` icon, Stroke style.
   ///
@@ -28686,32 +28962,48 @@ class SDGAIconsStroke {
   /// ![square-arrow-left-01](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/square-arrow-left-01.png)
   ///
   /// Category: Arrows.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData squareArrowLeft01 = IconData(0xECB2,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `square-arrow-left-02` icon, Stroke style.
   ///
   /// ![square-arrow-left-02](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/square-arrow-left-02.png)
   ///
   /// Category: Arrows.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData squareArrowLeft02 = IconData(0xECB3,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `square-arrow-left-03` icon, Stroke style.
   ///
   /// ![square-arrow-left-03](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/square-arrow-left-03.png)
   ///
   /// Category: Arrows.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData squareArrowLeft03 = IconData(0xECB4,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `square-arrow-left-double` icon, Stroke style.
   ///
   /// ![square-arrow-left-double](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/square-arrow-left-double.png)
   ///
   /// Category: Arrows.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData squareArrowLeftDouble = IconData(0xECB5,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `square-arrow-left-right` icon, Stroke style.
   ///
@@ -28790,32 +29082,48 @@ class SDGAIconsStroke {
   /// ![square-arrow-right-01](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/square-arrow-right-01.png)
   ///
   /// Category: Arrows.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData squareArrowRight01 = IconData(0xECBF,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `square-arrow-right-02` icon, Stroke style.
   ///
   /// ![square-arrow-right-02](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/square-arrow-right-02.png)
   ///
   /// Category: Arrows.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData squareArrowRight02 = IconData(0xECC0,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `square-arrow-right-03` icon, Stroke style.
   ///
   /// ![square-arrow-right-03](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/square-arrow-right-03.png)
   ///
   /// Category: Arrows.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData squareArrowRight03 = IconData(0xECC1,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `square-arrow-right-double` icon, Stroke style.
   ///
   /// ![square-arrow-right-double](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/square-arrow-right-double.png)
   ///
   /// Category: Arrows.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData squareArrowRightDouble = IconData(0xECC2,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `square-arrow-shrink-01` icon, Stroke style.
   ///
@@ -28878,16 +29186,24 @@ class SDGAIconsStroke {
   /// ![square-arrow-up-left](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/square-arrow-up-left.png)
   ///
   /// Category: Arrows.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData squareArrowUpLeft = IconData(0xECCA,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `square-arrow-up-right` icon, Stroke style.
   ///
   /// ![square-arrow-up-right](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/square-arrow-up-right.png)
   ///
   /// Category: Arrows.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData squareArrowUpRight = IconData(0xECCB,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `square-arrow-vertical` icon, Stroke style.
   ///
@@ -29110,8 +29426,12 @@ class SDGAIconsStroke {
   /// ![star-half](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/star-half.png)
   ///
   /// Category: Saved. Keywords: half-star, half-rate, half-review.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData starHalf = IconData(0xECE5,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `star-off` icon, Stroke style.
   ///
@@ -31190,32 +31510,48 @@ class SDGAIconsStroke {
   /// ![text-indent](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/text-indent.png)
   ///
   /// Category: Editing.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData textIndent = IconData(0xEDD6,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `text-indent-01` icon, Stroke style.
   ///
   /// ![text-indent-01](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/text-indent-01.png)
   ///
   /// Category: Editing.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData textIndent01 = IconData(0xEDD7,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `text-indent-less` icon, Stroke style.
   ///
   /// ![text-indent-less](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/text-indent-less.png)
   ///
   /// Category: Editing.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData textIndentLess = IconData(0xEDD8,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `text-indent-more` icon, Stroke style.
   ///
   /// ![text-indent-more](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/text-indent-more.png)
   ///
   /// Category: Editing.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData textIndentMore = IconData(0xEDD9,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `text-italic` icon, Stroke style.
   ///
@@ -31334,8 +31670,12 @@ class SDGAIconsStroke {
   /// ![text-wrap](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/text-wrap.png)
   ///
   /// Category: Editing.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData textWrap = IconData(0xEDE7,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `the-prophets-mosque` icon, Stroke style.
   ///
@@ -32790,24 +33130,36 @@ class SDGAIconsStroke {
   /// ![undo](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/undo.png)
   ///
   /// Category: Editing.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData undo = IconData(0xF135,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `undo-02` icon, Stroke style.
   ///
   /// ![undo-02](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/undo-02.png)
   ///
   /// Category: Editing.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData undo02 = IconData(0xF136,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `undo-03` icon, Stroke style.
   ///
   /// ![undo-03](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/undo-03.png)
   ///
   /// Category: Editing.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData undo03 = IconData(0xF137,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `unfold-less` icon, Stroke style.
   ///

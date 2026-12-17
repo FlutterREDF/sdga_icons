@@ -13,7 +13,7 @@ a **Stroke** and a **Solid** style, generated from DGA's Figma library
 
 ```yaml
 dependencies:
-  sdga_icons: ^1.0.0
+  sdga_icons: ^1.1.0
 ```
 
 ## Usage
@@ -38,6 +38,25 @@ Both classes have the same names, so switching style is a class swap.
 - Each constant's doc comment shows a preview of the icon, its DGA category and its search keywords, so your IDE's
   hover and autocomplete help you pick.
 - The [example app](#example-app) lists every icon by DGA category, with search. Tap an icon to copy its name.
+
+### Right-to-left
+
+Icons whose direction stands for reading order are mirrored in right-to-left text, as Flutter's Material
+Icons are (`matchTextDirection: true`). In Arabic, `arrowLeft01` points right, so it always means "back" or
+"start":
+
+```dart
+// Points left in English and right in Arabic.
+IconButton(icon: const Icon(SDGAIconsStroke.arrowLeft01), onPressed: back);
+```
+
+This covers horizontal and diagonal arrows and chevrons, undo/redo, reply, send, help, text indent, lists and
+a few others; the doc comment of each mirrored icon says so. Icons with a physical direction (map turns,
+gestures, rotation, `textAlignLeft`), media controls and icons with an explicit pair
+(`leftToRightListBullet`/`rightToLeftListBullet`) don't mirror. The full list is in
+[`tool/mirrored.txt`](tool/mirrored.txt).
+
+Don't pick the left or right icon from `Directionality` yourself for these icons, or they flip twice.
 
 ### Tree shaking
 

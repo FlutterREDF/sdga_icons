@@ -1,3 +1,10 @@
+## 1.1.0
+* **New**: Directional icons mirror in right-to-left text again (`matchTextDirection: true`), as in 0.x and in
+  Flutter's Material Icons. This covers horizontal and diagonal arrows and chevrons, undo/redo, reply, send,
+  help, text indent, lists and a few others; see "Right-to-left" in the README. Icons with a physical direction
+  (`mouseLeftClick01`, `rotateLeft01`, `textAlignLeft`, `leftToRightListBullet`, gestures, …) no longer mirror,
+  unlike 0.x. If you picked the left or right icon from `Directionality` yourself, use one icon instead.
+
 ## 1.0.0
 Moves the package to DGA's new icon library ("Icons - Platforms Code (Community)"). See "Migrating from 0.x" in the README.
 

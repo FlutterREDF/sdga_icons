@@ -1,0 +1,111 @@
+# Icons that mirror in right-to-left text: their IconData gets matchTextDirection: true.
+#
+# Mirror an icon when its direction stands for reading order (back/forward, start/end, undo, reply, indent, ...),
+# as Flutter's Material Icons do. Leave it out when the direction is physical (map turns, gestures, rotation,
+# text-align-left), for media playback (play, next, go-forward-10-sec), when the glyph holds letters, digits or
+# currency signs, or when DGA already has an explicit LTR/RTL pair (left-to-right-list-*, right-to-left-list-*).
+# Material also leaves login/logout and share unmirrored.
+#
+# One icon name (as in icons/) per line. tool/generate.py stops if a name here isn't an icon.
+
+# Horizontal arrows and chevrons: 'left' reads as 'back/start', 'right' as 'forward/end'
+arrow-left-01
+arrow-left-02
+arrow-left-03
+arrow-left-04
+arrow-left-05
+arrow-left-double
+arrow-right-01
+arrow-right-02
+arrow-right-03
+arrow-right-04
+arrow-right-05
+arrow-right-double
+arrow-turn-backward
+arrow-turn-forward
+circle-arrow-left-01
+circle-arrow-left-02
+circle-arrow-left-03
+circle-arrow-left-double
+circle-arrow-right-01
+circle-arrow-right-02
+circle-arrow-right-03
+circle-arrow-right-double
+direction-left-01
+direction-left-02
+direction-right-01
+direction-right-02
+link-backward
+link-forward
+square-arrow-left-01
+square-arrow-left-02
+square-arrow-left-03
+square-arrow-left-double
+square-arrow-right-01
+square-arrow-right-02
+square-arrow-right-03
+square-arrow-right-double
+
+# Diagonal arrows (like Material's call_made / open_in_new)
+arrow-down-left-01
+arrow-down-left-02
+arrow-down-right-01
+arrow-down-right-02
+arrow-up-left-01
+arrow-up-left-02
+arrow-up-right-01
+arrow-up-right-02
+circle-arrow-down-left
+circle-arrow-down-right
+circle-arrow-up-left
+circle-arrow-up-right
+square-arrow-down-left
+square-arrow-down-right
+square-arrow-up-left
+square-arrow-up-right
+
+# Undo and redo
+redo
+redo-02
+redo-03
+undo
+undo-02
+undo-03
+
+# Reply and send
+mail-reply-01
+mail-reply-02
+mail-reply-all-01
+mail-reply-all-02
+mail-send-01
+mail-send-02
+send-to-mobile
+
+# Help (the Arabic question mark is mirrored)
+bubble-chat-question
+help-circle
+help-square
+message-question
+
+# Text layout: indent, wrap, lists, sort
+list-view
+paragraph-bullets-point-01
+paragraph-bullets-point-02
+sorting-04
+sorting-05
+text-indent
+text-indent-01
+text-indent-less
+text-indent-more
+text-wrap
+
+# Things that read along the line: labels, half star, trend charts, take-off and landing
+airplane-landing-01
+airplane-landing-02
+airplane-take-off-01
+airplane-take-off-02
+chart-decrease
+chart-increase
+label
+label-important
+star-half

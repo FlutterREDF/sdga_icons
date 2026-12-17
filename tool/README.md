@@ -38,6 +38,8 @@ It also writes `build/icons/report.txt` and `build/icons/preview.html` (serve th
    - `NEW`: icons that got a new code point.
    - `MISSING`: an icon without both styles; it is left out of both classes.
    - `CHECK`: the backup merge engine was used or white shapes were cut out. Look at these in the preview.
+4. New arrows or other directional icons? Add the ones that should mirror in RTL to `tool/mirrored.txt`
+   (the file explains which do) and rebuild.
 4. If an icon disappeared from the library, its constant disappears too: that's a breaking change, so note it
    in the CHANGELOG. New icons always get code points above the highest one, so freed code points are never reused.
 5. `flutter analyze`, run the example, commit `icons/`, `tool/codepoints.json` and the generated files.
