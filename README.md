@@ -13,7 +13,7 @@ a **Stroke** and a **Solid** style, generated from DGA's Figma library
 
 ```yaml
 dependencies:
-  sdga_icons: ^1.1.0
+  sdga_icons: ^1.1.1
 ```
 
 ## Usage

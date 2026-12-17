@@ -1109,7 +1109,7 @@ class SDGAIconsStroke {
   ///
   /// ![al-masmak-palace-01](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/al-masmak-palace-01.png)
   ///
-  /// Category: Saudi Culture. Keywords: lower right direction arrow, Diagonal descent arrow.
+  /// Category: Saudi Culture. Keywords: Masmak Palace, Masmak Fortress, Al Masmak, Riyadh, fort, landmark, heritage.
   static const IconData alMasmakPalace01 = IconData(0xEFE3,
       fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
 
@@ -1117,7 +1117,7 @@ class SDGAIconsStroke {
   ///
   /// ![al-masmak-palace-02](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/al-masmak-palace-02.png)
   ///
-  /// Category: Community Icons. Keywords: lower right direction arrow, Diagonal descent arrow.
+  /// Category: Community Icons. Keywords: Masmak Palace, Masmak Fortress, Al Masmak, Riyadh, fort, landmark, heritage.
   static const IconData alMasmakPalace02 = IconData(0xEFE4,
       fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
 
@@ -1125,7 +1125,7 @@ class SDGAIconsStroke {
   ///
   /// ![al-masmak-palace-03](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/al-masmak-palace-03.png)
   ///
-  /// Category: Community Icons. Keywords: lower right direction arrow, Diagonal descent arrow.
+  /// Category: Community Icons. Keywords: Masmak Palace, Masmak Fortress, Al Masmak, Riyadh, fort, landmark, heritage.
   static const IconData alMasmakPalace03 = IconData(0xEFE5,
       fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
 
@@ -1213,7 +1213,7 @@ class SDGAIconsStroke {
   ///
   /// ![alfaisaliyyah](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/alfaisaliyyah.png)
   ///
-  /// Category: Saudi Culture. Keywords: lower right direction arrow, Diagonal descent arrow.
+  /// Category: Saudi Culture. Keywords: Al Faisaliah Tower, Faisaliyah, Riyadh, skyscraper, landmark.
   static const IconData alfaisaliyyah = IconData(0xEFE6,
       fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
 
@@ -1381,7 +1381,7 @@ class SDGAIconsStroke {
   ///
   /// ![alkharj-water-tower](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/alkharj-water-tower.png)
   ///
-  /// Category: Saudi Culture. Keywords: lower right direction arrow, Diagonal descent arrow.
+  /// Category: Saudi Culture. Keywords: Al-Kharj water tower, water tower, Al-Kharj, landmark.
   static const IconData alkharjWaterTower = IconData(0xEFE7,
       fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
 
@@ -1509,7 +1509,7 @@ class SDGAIconsStroke {
   ///
   /// ![alula](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/alula.png)
   ///
-  /// Category: Saudi Culture. Keywords: lower right direction arrow, Diagonal descent arrow.
+  /// Category: Saudi Culture. Keywords: AlUla, Hegra, Mada'in Salih, Nabataean tomb, heritage site, UNESCO, landmark.
   static const IconData alula = IconData(0xEFE8,
       fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
 
@@ -1517,7 +1517,7 @@ class SDGAIconsStroke {
   ///
   /// ![alula-heritage](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/alula-heritage.png)
   ///
-  /// Category: Saudi Culture. Keywords: lower right direction arrow, Diagonal descent arrow.
+  /// Category: Saudi Culture. Keywords: AlUla, heritage, rock formation, desert rocks, landmark.
   static const IconData alulaHeritage = IconData(0xEFE9,
       fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
 
@@ -1829,7 +1829,7 @@ class SDGAIconsStroke {
   ///
   /// ![arabian-horse](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/arabian-horse.png)
   ///
-  /// Category: Saudi Culture. Keywords: lower right direction arrow, Diagonal descent arrow.
+  /// Category: Saudi Culture. Keywords: Arabian horse, horse, equestrian, horse riding, animal, heritage.
   static const IconData arabianHorse = IconData(0xEFF1,
       fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
 
@@ -1837,7 +1837,7 @@ class SDGAIconsStroke {
   ///
   /// ![aramco-tower](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/aramco-tower.png)
   ///
-  /// Category: Saudi Culture. Keywords: lower right direction arrow, Diagonal descent arrow.
+  /// Category: Saudi Culture. Keywords: Aramco tower, skyscraper, building, landmark.
   static const IconData aramcoTower = IconData(0xEFF2,
       fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
 
@@ -2645,7 +2645,7 @@ class SDGAIconsStroke {
   ///
   /// ![at-turaif-district-01](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/at-turaif-district-01.png)
   ///
-  /// Category: Community Icons. Keywords: lower right direction arrow, Diagonal descent arrow.
+  /// Category: Community Icons. Keywords: At-Turaif, Diriyah, mud-brick, Najdi architecture, UNESCO, heritage site, landmark.
   static const IconData atTuraifDistrict01 = IconData(0xEFF4,
       fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
 
@@ -2653,7 +2653,7 @@ class SDGAIconsStroke {
   ///
   /// ![at-turaif-district-02](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/at-turaif-district-02.png)
   ///
-  /// Category: Community Icons. Keywords: lower right direction arrow, Diagonal descent arrow.
+  /// Category: Community Icons. Keywords: At-Turaif, Diriyah, mud-brick, Najdi architecture, UNESCO, heritage site, landmark.
   static const IconData atTuraifDistrict02 = IconData(0xEFF5,
       fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
 
@@ -3509,7 +3509,7 @@ class SDGAIconsStroke {
   ///
   /// ![bisht](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/bisht.png)
   ///
-  /// Category: Saudi Culture. Keywords: lower right direction arrow, Diagonal descent arrow.
+  /// Category: Saudi Culture. Keywords: bisht, cloak, mishlah, traditional clothing, men's wear, formal dress.
   static const IconData bisht = IconData(0xF002,
       fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
 
@@ -5889,7 +5889,7 @@ class SDGAIconsStroke {
   ///
   /// ![camel](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/camel.png)
   ///
-  /// Category: Saudi Culture. Keywords: lower right direction arrow, Diagonal descent arrow.
+  /// Category: Saudi Culture. Keywords: camel, desert, Bedouin, animal, travel.
   static const IconData camel = IconData(0xE266,
       fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
 
@@ -7817,7 +7817,7 @@ class SDGAIconsStroke {
   ///
   /// ![clock-tower](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/clock-tower.png)
   ///
-  /// Category: Saudi Culture. Keywords: lower right direction arrow, Diagonal descent arrow.
+  /// Category: Saudi Culture. Keywords: Makkah clock tower, Abraj Al Bait, Royal Clock Tower, Mecca, landmark.
   static const IconData clockTower = IconData(0xF030,
       fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
 
@@ -9481,7 +9481,7 @@ class SDGAIconsStroke {
   ///
   /// ![dallah-01](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/dallah-01.png)
   ///
-  /// Category: Saudi Culture. Keywords: lower right direction arrow, Diagonal descent arrow.
+  /// Category: Saudi Culture. Keywords: dallah, Arabic coffee pot, coffee pot, gahwa, Saudi coffee, hospitality.
   static const IconData dallah01 = IconData(0xF035,
       fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
 
@@ -9489,7 +9489,7 @@ class SDGAIconsStroke {
   ///
   /// ![dallah-02](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/dallah-02.png)
   ///
-  /// Category: Community Icons. Keywords: lower right direction arrow, Diagonal descent arrow.
+  /// Category: Community Icons. Keywords: dallah, Arabic coffee pot, coffee pot, gahwa, Saudi coffee, hospitality.
   static const IconData dallah02 = IconData(0xF036,
       fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
 
@@ -9497,7 +9497,7 @@ class SDGAIconsStroke {
   ///
   /// ![dallah-03](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/dallah-03.png)
   ///
-  /// Category: Community Icons. Keywords: lower right direction arrow, Diagonal descent arrow.
+  /// Category: Community Icons. Keywords: dallah, Arabic coffee pot, coffee pot, gahwa, Saudi coffee, hospitality.
   static const IconData dallah03 = IconData(0xF037,
       fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
 
@@ -9505,7 +9505,7 @@ class SDGAIconsStroke {
   ///
   /// ![dallah-cup-01](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/dallah-cup-01.png)
   ///
-  /// Category: Community Icons. Keywords: lower right direction arrow, Diagonal descent arrow.
+  /// Category: Community Icons. Keywords: dallah, Arabic coffee, pouring coffee, coffee pot, finjan, gahwa, hospitality.
   static const IconData dallahCup01 = IconData(0xF038,
       fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
 
@@ -9513,7 +9513,7 @@ class SDGAIconsStroke {
   ///
   /// ![dallah-cup-02](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/dallah-cup-02.png)
   ///
-  /// Category: Community Icons. Keywords: lower right direction arrow, Diagonal descent arrow.
+  /// Category: Community Icons. Keywords: dallah, Arabic coffee, pouring coffee, coffee pot, finjan, gahwa, hospitality.
   static const IconData dallahCup02 = IconData(0xF039,
       fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
 
@@ -9801,7 +9801,7 @@ class SDGAIconsStroke {
   ///
   /// ![dates-plate](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/dates-plate.png)
   ///
-  /// Category: Saudi Culture. Keywords: lower right direction arrow, Diagonal descent arrow.
+  /// Category: Saudi Culture. Keywords: dates, date plate, tamr, palm dates, hospitality, food.
   static const IconData datesPlate = IconData(0xF03D,
       fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
 
@@ -11121,7 +11121,7 @@ class SDGAIconsStroke {
   ///
   /// ![drum](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/drum.png)
   ///
-  /// Category: Saudi Culture. Keywords: lower right direction arrow, Diagonal descent arrow.
+  /// Category: Saudi Culture. Keywords: drum, tabl, daf, percussion, Ardah, traditional music, music.
   static const IconData drum = IconData(0xF046,
       fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
 
@@ -11433,7 +11433,7 @@ class SDGAIconsStroke {
   ///
   /// ![elephant-mountain](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/elephant-mountain.png)
   ///
-  /// Category: Saudi Culture. Keywords: lower right direction arrow, Diagonal descent arrow.
+  /// Category: Saudi Culture. Keywords: Elephant Rock, Jabal AlFil, AlUla, rock formation, desert, landmark.
   static const IconData elephantMountain = IconData(0xF04A,
       fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
 
@@ -11809,7 +11809,7 @@ class SDGAIconsStroke {
   ///
   /// ![falcon](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/falcon.png)
   ///
-  /// Category: Saudi Culture. Keywords: lower right direction arrow, Diagonal descent arrow.
+  /// Category: Saudi Culture. Keywords: falcon, falconry, saqr, bird, hunting, heritage.
   static const IconData falcon = IconData(0xF04E,
       fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
 
@@ -14593,7 +14593,7 @@ class SDGAIconsStroke {
   ///
   /// ![hegra](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/hegra.png)
   ///
-  /// Category: Community Icons. Keywords: lower right direction arrow, Diagonal descent arrow.
+  /// Category: Community Icons. Keywords: Hegra, Mada'in Salih, AlUla, Nabataean tomb, Qasr al-Farid, UNESCO, heritage site, landmark.
   static const IconData hegra = IconData(0xF06C,
       fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
 
@@ -16041,7 +16041,7 @@ class SDGAIconsStroke {
   ///
   /// ![ithra-library](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/ithra-library.png)
   ///
-  /// Category: Saudi Culture. Keywords: lower right direction arrow, Diagonal descent arrow.
+  /// Category: Saudi Culture. Keywords: Ithra, King Abdulaziz Center for World Culture, Dhahran, library, culture, landmark.
   static const IconData ithraLibrary = IconData(0xF084,
       fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
 
@@ -16049,7 +16049,7 @@ class SDGAIconsStroke {
   ///
   /// ![jambiya](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/jambiya.png)
   ///
-  /// Category: Saudi Culture. Keywords: lower right direction arrow, Diagonal descent arrow.
+  /// Category: Saudi Culture. Keywords: jambiya, khanjar, dagger, traditional dagger, heritage.
   static const IconData jambiya = IconData(0xF085,
       fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
 
@@ -16489,7 +16489,7 @@ class SDGAIconsStroke {
   ///
   /// ![khuzama](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/khuzama.png)
   ///
-  /// Category: Community Icons. Keywords: lower right direction arrow, Diagonal descent arrow.
+  /// Category: Community Icons. Keywords: khuzama, lavender, flower, plant, fragrance, nature.
   static const IconData khuzama = IconData(0xF089,
       fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
 
@@ -16529,7 +16529,7 @@ class SDGAIconsStroke {
   ///
   /// ![kingdom-tower](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/kingdom-tower.png)
   ///
-  /// Category: Saudi Culture. Keywords: lower right direction arrow, Diagonal descent arrow.
+  /// Category: Saudi Culture. Keywords: Kingdom Centre, Kingdom Tower, Riyadh, skyscraper, landmark.
   static const IconData kingdomTower = IconData(0xF08A,
       fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
 
@@ -16569,7 +16569,7 @@ class SDGAIconsStroke {
   ///
   /// ![kleeja](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/kleeja.png)
   ///
-  /// Category: Saudi Culture. Keywords: lower right direction arrow, Diagonal descent arrow.
+  /// Category: Saudi Culture. Keywords: kleeja, kleicha, date cookie, Qassim, sweets, pastry, dessert.
   static const IconData kleeja = IconData(0xF08C,
       fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
 
@@ -18773,7 +18773,7 @@ class SDGAIconsStroke {
   ///
   /// ![majdoul-tower](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/majdoul-tower.png)
   ///
-  /// Category: Saudi Culture. Keywords: lower right direction arrow, Diagonal descent arrow.
+  /// Category: Saudi Culture. Keywords: Majdoul Tower, Riyadh, twisted tower, skyscraper, landmark.
   static const IconData majdoulTower = IconData(0xF096,
       fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
 
@@ -18781,7 +18781,7 @@ class SDGAIconsStroke {
   ///
   /// ![makkah](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/makkah.png)
   ///
-  /// Category: Saudi Culture. Keywords: lower right direction arrow, Diagonal descent arrow.
+  /// Category: Saudi Culture. Keywords: Makkah, Mecca, Kaaba, Masjid al-Haram, Hajj, Umrah, holy mosque.
   static const IconData makkah = IconData(0xF097,
       fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
 
@@ -18789,7 +18789,7 @@ class SDGAIconsStroke {
   ///
   /// ![makkah-gate](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/makkah-gate.png)
   ///
-  /// Category: Saudi Culture. Keywords: lower right direction arrow, Diagonal descent arrow.
+  /// Category: Saudi Culture. Keywords: Makkah Gate, Quran Gate, Mecca, gate, arch, landmark.
   static const IconData makkahGate = IconData(0xF098,
       fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
 
@@ -19253,7 +19253,7 @@ class SDGAIconsStroke {
   ///
   /// ![medina](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/medina.png)
   ///
-  /// Category: Saudi Culture. Keywords: lower right direction arrow, Diagonal descent arrow.
+  /// Category: Saudi Culture. Keywords: Madinah, Medina, Prophet's Mosque, Al-Masjid an-Nabawi, green dome, holy mosque.
   static const IconData medina = IconData(0xF0A0,
       fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
 
@@ -19469,7 +19469,7 @@ class SDGAIconsStroke {
   ///
   /// ![mesbah](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/mesbah.png)
   ///
-  /// Category: Saudi Culture. Keywords: lower right direction arrow, Diagonal descent arrow.
+  /// Category: Saudi Culture. Keywords: misbaha, mesbah, prayer beads, tasbih, rosary, dhikr.
   static const IconData mesbah = IconData(0xF0A5,
       fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
 
@@ -21289,7 +21289,7 @@ class SDGAIconsStroke {
   ///
   /// ![mubkhara-01](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/mubkhara-01.png)
   ///
-  /// Category: Saudi Culture. Keywords: lower right direction arrow, Diagonal descent arrow.
+  /// Category: Saudi Culture. Keywords: mubkhara, incense burner, bakhoor, oud incense, fragrance, hospitality.
   static const IconData mubkhara01 = IconData(0xF0AA,
       fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
 
@@ -21297,7 +21297,7 @@ class SDGAIconsStroke {
   ///
   /// ![mubkhara-02](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/mubkhara-02.png)
   ///
-  /// Category: Community Icons. Keywords: lower right direction arrow, Diagonal descent arrow.
+  /// Category: Community Icons. Keywords: mubkhara, incense burner, bakhoor, oud incense, fragrance, hospitality.
   static const IconData mubkhara02 = IconData(0xF0AB,
       fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
 
@@ -21305,7 +21305,7 @@ class SDGAIconsStroke {
   ///
   /// ![mubkhara-03](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/mubkhara-03.png)
   ///
-  /// Category: Community Icons. Keywords: lower right direction arrow, Diagonal descent arrow.
+  /// Category: Community Icons. Keywords: mubkhara, incense burner, bakhoor, oud incense, fragrance, hospitality.
   static const IconData mubkhara03 = IconData(0xF0AC,
       fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
 
@@ -21457,7 +21457,7 @@ class SDGAIconsStroke {
   ///
   /// ![najran-heritage](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/najran-heritage.png)
   ///
-  /// Category: Saudi Culture. Keywords: lower right direction arrow, Diagonal descent arrow.
+  /// Category: Saudi Culture. Keywords: Najran, heritage, rock art, petroglyphs, carvings, landmark.
   static const IconData najranHeritage = IconData(0xF0AD,
       fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
 
@@ -21465,7 +21465,7 @@ class SDGAIconsStroke {
   ///
   /// ![nakhlah](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/nakhlah.png)
   ///
-  /// Category: Community Icons. Keywords: lower right direction arrow, Diagonal descent arrow.
+  /// Category: Community Icons. Keywords: nakhlah, palm tree, date palm, nakhla, tree, nature.
   static const IconData nakhlah = IconData(0xF0AE,
       fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
 
@@ -22113,7 +22113,7 @@ class SDGAIconsStroke {
   ///
   /// ![oil](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/oil.png)
   ///
-  /// Category: Saudi Culture. Keywords: lower right direction arrow, Diagonal descent arrow.
+  /// Category: Saudi Culture. Keywords: oil, petroleum, oil well, pumpjack, oil pump, energy, industry.
   static const IconData oil = IconData(0xF0B4,
       fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
 
@@ -22233,7 +22233,7 @@ class SDGAIconsStroke {
   ///
   /// ![oud](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/oud.png)
   ///
-  /// Category: Saudi Culture. Keywords: lower right direction arrow, Diagonal descent arrow.
+  /// Category: Saudi Culture. Keywords: oud, lute, musical instrument, Arabic music, music.
   static const IconData oud = IconData(0xF0B5,
       fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
 
@@ -25517,7 +25517,7 @@ class SDGAIconsStroke {
   ///
   /// ![riyadh-water-tower](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/riyadh-water-tower.png)
   ///
-  /// Category: Saudi Culture. Keywords: lower right direction arrow, Diagonal descent arrow.
+  /// Category: Saudi Culture. Keywords: Riyadh water tower, water tower, Riyadh, landmark.
   static const IconData riyadhWaterTower = IconData(0xF0E7,
       fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
 
@@ -26189,7 +26189,7 @@ class SDGAIconsStroke {
   ///
   /// ![sand-dunes](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/sand-dunes.png)
   ///
-  /// Category: Saudi Culture. Keywords: lower right direction arrow, Diagonal descent arrow.
+  /// Category: Saudi Culture. Keywords: sand dunes, desert, Empty Quarter, Rub' al Khali, sun, nature.
   static const IconData sandDunes = IconData(0xF0EE,
       fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
 
@@ -26261,7 +26261,7 @@ class SDGAIconsStroke {
   ///
   /// ![saudi-arabia-logo](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/saudi-arabia-logo.png)
   ///
-  /// Category: Saudi Culture. Keywords: lower right direction arrow, Diagonal descent arrow.
+  /// Category: Saudi Culture. Keywords: Saudi emblem, national emblem, palm tree, crossed swords, Saudi Arabia, KSA.
   static const IconData saudiArabiaLogo = IconData(0xF0EF,
       fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
 
@@ -26269,7 +26269,7 @@ class SDGAIconsStroke {
   ///
   /// ![saudi-arabia-map-01](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/saudi-arabia-map-01.png)
   ///
-  /// Category: Saudi Culture. Keywords: lower right direction arrow, Diagonal descent arrow.
+  /// Category: Saudi Culture. Keywords: Saudi Arabia map, Kingdom of Saudi Arabia, KSA, country, map, borders.
   static const IconData saudiArabiaMap01 = IconData(0xF0F0,
       fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
 
@@ -26277,7 +26277,7 @@ class SDGAIconsStroke {
   ///
   /// ![saudi-arabia-map-02](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/saudi-arabia-map-02.png)
   ///
-  /// Category: Community Icons. Keywords: lower right direction arrow, Diagonal descent arrow.
+  /// Category: Community Icons. Keywords: Saudi Arabia map, Kingdom of Saudi Arabia, KSA, country, map, borders.
   static const IconData saudiArabiaMap02 = IconData(0xF0F1,
       fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
 
@@ -26285,7 +26285,7 @@ class SDGAIconsStroke {
   ///
   /// ![saudi-coffee-fenjan](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/saudi-coffee-fenjan.png)
   ///
-  /// Category: Saudi Culture. Keywords: lower right direction arrow, Diagonal descent arrow.
+  /// Category: Saudi Culture. Keywords: Arabic coffee cup, finjan, fenjan, gahwa, Saudi coffee, hospitality.
   static const IconData saudiCoffeeFenjan = IconData(0xF0F2,
       fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
 
@@ -26293,7 +26293,7 @@ class SDGAIconsStroke {
   ///
   /// ![saudi-shemagh](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/saudi-shemagh.png)
   ///
-  /// Category: Saudi Culture. Keywords: lower right direction arrow, Diagonal descent arrow.
+  /// Category: Saudi Culture. Keywords: shemagh, ghutra, agal, headdress, Saudi man, traditional clothing.
   static const IconData saudiShemagh = IconData(0xF0F3,
       fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
 
@@ -27793,7 +27793,7 @@ class SDGAIconsStroke {
   ///
   /// ![sidra-tree](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/sidra-tree.png)
   ///
-  /// Category: Saudi Culture. Keywords: lower right direction arrow, Diagonal descent arrow.
+  /// Category: Saudi Culture. Keywords: sidr tree, sidra, lote tree, Ziziphus, tree, desert tree, nature.
   static const IconData sidraTree = IconData(0xF10A,
       fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
 
@@ -28793,7 +28793,7 @@ class SDGAIconsStroke {
   ///
   /// ![sprayer](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/sprayer.png)
   ///
-  /// Category: Saudi Culture. Keywords: lower right direction arrow, Diagonal descent arrow.
+  /// Category: Saudi Culture. Keywords: mirash, rose water sprinkler, perfume sprinkler, rose water, fragrance, hospitality.
   static const IconData sprayer = IconData(0xF110,
       fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
 
@@ -30869,7 +30869,7 @@ class SDGAIconsStroke {
   ///
   /// ![tafsha](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/tafsha.png)
   ///
-  /// Category: Saudi Culture. Keywords: lower right direction arrow, Diagonal descent arrow.
+  /// Category: Saudi Culture. Keywords: tafsha, straw hat, palm leaf hat, woven hat, traditional hat, heritage.
   static const IconData tafsha = IconData(0xF120,
       fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
 
@@ -31237,7 +31237,7 @@ class SDGAIconsStroke {
   ///
   /// ![television-tower](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/television-tower.png)
   ///
-  /// Category: Saudi Culture. Keywords: lower right direction arrow, Diagonal descent arrow.
+  /// Category: Saudi Culture. Keywords: Riyadh TV Tower, television tower, broadcast tower, Riyadh, landmark.
   static const IconData televisionTower = IconData(0xF123,
       fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
 
@@ -31261,7 +31261,7 @@ class SDGAIconsStroke {
   ///
   /// ![tent](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/tent.png)
   ///
-  /// Category: Saudi Culture. Keywords: lower right direction arrow, Diagonal descent arrow.
+  /// Category: Saudi Culture. Keywords: tent, Bedouin tent, bait al-sha'ar, camping, desert, hospitality.
   static const IconData tent = IconData(0xF124,
       fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
 
@@ -35605,7 +35605,7 @@ class SDGAIconsStroke {
   ///
   /// ![zubairi-footwear](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/zubairi-footwear.png)
   ///
-  /// Category: Saudi Culture. Keywords: lower right direction arrow, Diagonal descent arrow.
+  /// Category: Saudi Culture. Keywords: Zubairi sandals, na'al, traditional sandals, footwear, shoes, heritage.
   static const IconData zubairiFootwear = IconData(0xF14E,
       fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
 

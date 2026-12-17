@@ -1,3 +1,9 @@
+## 1.1.1
+* **Fix**: The 54 Saudi icons (Saudi Culture, plus Hegra, At-Turaif, Masmak, dallah, mubkhara, nakhlah and khuzama
+  in Community Icons) had an arrow's search keywords copied from the DGA Figma file. They now have their own
+  (e.g. `makkah`: Makkah, Mecca, Kaaba, Masjid al-Haram, Hajj, Umrah). This shows in doc comments and in the
+  example app's search.
+
 ## 1.1.0
 * **New**: Directional icons mirror in right-to-left text again (`matchTextDirection: true`), as in 0.x and in
   Flutter's Material Icons. This covers horizontal and diagonal arrows and chevrons, undo/redo, reply, send,
