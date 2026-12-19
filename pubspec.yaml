@@ -1,6 +1,6 @@
 name: sdga_icons
 description: The Saudi Digital Government Authority (DGA) icon library for Flutter. +4,400 icons in Stroke and Solid styles, usable with Flutter's Icon widget.
-version: 1.1.1
+version: 1.2.0
 maintainer: OGhareeb
 homepage: https://design.dga.gov.sa/guidelines/foundations/iconography
 repository: https://github.com/FlutterREDF/sdga_icons

@@ -13,7 +13,7 @@ a **Stroke** and a **Solid** style, generated from DGA's Figma library
 
 ```yaml
 dependencies:
-  sdga_icons: ^1.1.1
+  sdga_icons: ^1.2.0
 ```
 
 ## Usage
@@ -50,10 +50,10 @@ Icons are (`matchTextDirection: true`). In Arabic, `arrowLeft01` points right, s
 IconButton(icon: const Icon(SDGAIconsStroke.arrowLeft01), onPressed: back);
 ```
 
-This covers horizontal and diagonal arrows and chevrons, undo/redo, reply, send, help, text indent, lists and
-a few others; the doc comment of each mirrored icon says so. Icons with a physical direction (map turns,
-gestures, rotation, `textAlignLeft`), media controls and icons with an explicit pair
-(`leftToRightListBullet`/`rightToLeftListBullet`) don't mirror. The full list is in
+This covers horizontal and diagonal arrows and chevrons, login/logout, import/export, undo/redo, reply, send,
+incoming/outgoing calls and messages, help, text indent, lists and a few others; the doc comment of each mirrored
+icon says so. Icons with a physical direction (map turns, gestures, rotation, `textAlignLeft`), media controls
+and icons with an explicit pair (`leftToRightListBullet`/`rightToLeftListBullet`) don't mirror. The full list is in
 [`tool/mirrored.txt`](tool/mirrored.txt).
 
 Don't pick the left or right icon from `Directionality` yourself for these icons, or they flip twice.

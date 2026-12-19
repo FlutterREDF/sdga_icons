@@ -4982,8 +4982,12 @@ class SDGAIconsStroke {
   /// ![bubble-chat-income](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/bubble-chat-income.png)
   ///
   /// Category: Communication.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData bubbleChatIncome = IconData(0xE209,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `bubble-chat-lock` icon, Stroke style.
   ///
@@ -5006,8 +5010,12 @@ class SDGAIconsStroke {
   /// ![bubble-chat-outcome](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/bubble-chat-outcome.png)
   ///
   /// Category: Communication.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData bubbleChatOutcome = IconData(0xE20C,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `bubble-chat-preview` icon, Stroke style.
   ///
@@ -5650,32 +5658,48 @@ class SDGAIconsStroke {
   /// ![call-incoming-01](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/call-incoming-01.png)
   ///
   /// Category: Communication.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData callIncoming01 = IconData(0xE257,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `call-incoming-02` icon, Stroke style.
   ///
   /// ![call-incoming-02](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/call-incoming-02.png)
   ///
   /// Category: Communication.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData callIncoming02 = IconData(0xE258,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `call-incoming-03` icon, Stroke style.
   ///
   /// ![call-incoming-03](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/call-incoming-03.png)
   ///
   /// Category: Communication.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData callIncoming03 = IconData(0xF00E,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `call-incoming-04` icon, Stroke style.
   ///
   /// ![call-incoming-04](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/call-incoming-04.png)
   ///
   /// Category: Communication.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData callIncoming04 = IconData(0xF00F,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `call-internal` icon, Stroke style.
   ///
@@ -5762,32 +5786,48 @@ class SDGAIconsStroke {
   /// ![call-outgoing-01](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/call-outgoing-01.png)
   ///
   /// Category: Communication.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData callOutgoing01 = IconData(0xE25E,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `call-outgoing-02` icon, Stroke style.
   ///
   /// ![call-outgoing-02](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/call-outgoing-02.png)
   ///
   /// Category: Communication. Keywords: calling.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData callOutgoing02 = IconData(0xE25F,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `call-outgoing-03` icon, Stroke style.
   ///
   /// ![call-outgoing-03](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/call-outgoing-03.png)
   ///
   /// Category: Communication.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData callOutgoing03 = IconData(0xF015,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `call-outgoing-04` icon, Stroke style.
   ///
   /// ![call-outgoing-04](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/call-outgoing-04.png)
   ///
   /// Category: Communication.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData callOutgoing04 = IconData(0xF016,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `call-paused` icon, Stroke style.
   ///
@@ -6882,8 +6922,12 @@ class SDGAIconsStroke {
   /// ![check-list](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/check-list.png)
   ///
   /// Category: Editing. Keywords: To-Do List, Tasks, Checklist, Task List, Agenda, Action Items, Checkmark List, Task Tracker, Completion List, Inventory, Task Manager, Reminders, Planner, Schedule, Check List, List view, List, Check List.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData checkList = IconData(0xE2D6,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `check-unread-01` icon, Stroke style.
   ///
@@ -9866,8 +9910,12 @@ class SDGAIconsStroke {
   /// ![delete-put-back](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/delete-put-back.png)
   ///
   /// Category: Actions. Keywords: restore, delete-back, remove-back, remove, trash.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData deletePutBack = IconData(0xE42F,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `delete-row` icon, Stroke style.
   ///
@@ -12050,8 +12098,12 @@ class SDGAIconsStroke {
   /// ![file-export](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/file-export.png)
   ///
   /// Category: Files.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData fileExport = IconData(0xE52C,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `file-favourite` icon, Stroke style.
   ///
@@ -12066,8 +12118,12 @@ class SDGAIconsStroke {
   /// ![file-import](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/file-import.png)
   ///
   /// Category: Files.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData fileImport = IconData(0xE52E,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `file-link` icon, Stroke style.
   ///
@@ -12890,8 +12946,12 @@ class SDGAIconsStroke {
   /// ![folder-export](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/folder-export.png)
   ///
   /// Category: Files.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData folderExport = IconData(0xE58D,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `folder-favourite` icon, Stroke style.
   ///
@@ -12914,8 +12974,12 @@ class SDGAIconsStroke {
   /// ![folder-import](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/folder-import.png)
   ///
   /// Category: Files.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData folderImport = IconData(0xE590,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `folder-library` icon, Stroke style.
   ///
@@ -18038,40 +18102,60 @@ class SDGAIconsStroke {
   /// ![login-01](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/login-01.png)
   ///
   /// Category: Access. Keywords: sign in, access, authenticate, enter, user-access, login access, member login, account entry, connect, portal-access, authorization, switch, member-access.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData login01 = IconData(0xE7DA,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `login-02` icon, Stroke style.
   ///
   /// ![login-02](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/login-02.png)
   ///
   /// Category: Access. Keywords: sign in, access, authenticate, enter, user-access, login access, member login, account entry, connect, portal-access, authorization, switch, member-access.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData login02 = IconData(0xE7DB,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `login-03` icon, Stroke style.
   ///
   /// ![login-03](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/login-03.png)
   ///
   /// Category: Access. Keywords: sign in, access, authenticate, enter, user-access, login access, member login, account entry, connect, portal-access, authorization, switch, member-access.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData login03 = IconData(0xE7DC,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `login-circle-01` icon, Stroke style.
   ///
   /// ![login-circle-01](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/login-circle-01.png)
   ///
   /// Category: Access. Keywords: sign in, access, enter, user-access, connect, secure entry, user gateway, authorization, user-login, member access, login-square, login-circle.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData loginCircle01 = IconData(0xE7DD,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `login-circle-02` icon, Stroke style.
   ///
   /// ![login-circle-02](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/login-circle-02.png)
   ///
   /// Category: Access. Keywords: sign in, access, enter, user-access, connect, secure entry, user gateway, authorization, user-login, member access, login-square, login-circle.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData loginCircle02 = IconData(0xE7DE,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `login-method` icon, Stroke style.
   ///
@@ -18086,40 +18170,60 @@ class SDGAIconsStroke {
   /// ![login-square-01](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/login-square-01.png)
   ///
   /// Category: Access. Keywords: sign in, access, enter, user-access, connect, secure entry, user gateway, authorization, user-login, member access, login-square.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData loginSquare01 = IconData(0xE7DF,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `login-square-02` icon, Stroke style.
   ///
   /// ![login-square-02](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/login-square-02.png)
   ///
   /// Category: Access. Keywords: sign in, access, enter, user-access, connect, secure entry, user gateway, authorization, user-login, member access, login-square.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData loginSquare02 = IconData(0xE7E0,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `logout-01` icon, Stroke style.
   ///
   /// ![logout-01](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/logout-01.png)
   ///
   /// Category: Access. Keywords: sign-out, exit, log-off, end-session, disconnect, leave, quit, close session, terminate, finish, power off, switch off.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData logout01 = IconData(0xE7E1,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `logout-02` icon, Stroke style.
   ///
   /// ![logout-02](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/logout-02.png)
   ///
   /// Category: Access. Keywords: sign-out, exit, log-off, end-session, disconnect, leave, quit, close session, terminate, finish.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData logout02 = IconData(0xE7E2,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `logout-03` icon, Stroke style.
   ///
   /// ![logout-03](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/logout-03.png)
   ///
   /// Category: Access. Keywords: sign-out, exit, log-off, end-session, disconnect, leave, quit, close session, terminate, finish.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData logout03 = IconData(0xE7E3,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `logout-04` icon, Stroke style.
   ///
@@ -18142,32 +18246,48 @@ class SDGAIconsStroke {
   /// ![logout-circle-01](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/logout-circle-01.png)
   ///
   /// Category: Access. Keywords: sign-out, exit, log-off, end-session, disconnect, leave, quit, close session, terminate, finish, power off, switch off, switch off.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData logoutCircle01 = IconData(0xE7E6,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `logout-circle-02` icon, Stroke style.
   ///
   /// ![logout-circle-02](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/logout-circle-02.png)
   ///
   /// Category: Access. Keywords: sign-out, exit, log-off, end-session, disconnect, leave, quit, close session, terminate, finish, power off, switch off, switch off.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData logoutCircle02 = IconData(0xE7E7,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `logout-square-01` icon, Stroke style.
   ///
   /// ![logout-square-01](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/logout-square-01.png)
   ///
   /// Category: Access. Keywords: sign-out, exit, log-off, end-session, disconnect, leave, quit, close session, terminate, finish, power off, switch off.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData logoutSquare01 = IconData(0xE7E8,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `logout-square-02` icon, Stroke style.
   ///
   /// ![logout-square-02](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/logout-square-02.png)
   ///
   /// Category: Access. Keywords: sign-out, exit, log-off, end-session, disconnect, leave, quit, close session, terminate, finish, power off, switch off.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData logoutSquare02 = IconData(0xE7E9,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `lollipop` icon, Stroke style.
   ///
@@ -18550,8 +18670,12 @@ class SDGAIconsStroke {
   /// ![mail-receive-02](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/mail-receive-02.png)
   ///
   /// Category: Communication. Keywords: gmail, email, incoming mail, incoming gmail, incoming message.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData mailReceive02 = IconData(0xE818,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `mail-remove-01` icon, Stroke style.
   ///
@@ -19350,8 +19474,12 @@ class SDGAIconsStroke {
   /// ![menu-02](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/menu-02.png)
   ///
   /// Category: Menu. Keywords: menu, hamburger, lines, list, grid.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData menu02 = IconData(0xE86C,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `menu-03` icon, Stroke style.
   ///
@@ -19374,8 +19502,12 @@ class SDGAIconsStroke {
   /// ![menu-05](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/menu-05.png)
   ///
   /// Category: Menu. Keywords: menu, hamburger, lines, list, grid.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData menu05 = IconData(0xE86F,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `menu-06` icon, Stroke style.
   ///
@@ -19422,8 +19554,12 @@ class SDGAIconsStroke {
   /// ![menu-11](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/menu-11.png)
   ///
   /// Category: Menu. Keywords: menu, hamburger, lines, list, grid.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData menu11 = IconData(0xE875,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `menu-circle` icon, Stroke style.
   ///
@@ -19614,16 +19750,24 @@ class SDGAIconsStroke {
   /// ![message-incoming-01](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/message-incoming-01.png)
   ///
   /// Category: Communication.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData messageIncoming01 = IconData(0xE88A,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `message-incoming-02` icon, Stroke style.
   ///
   /// ![message-incoming-02](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/message-incoming-02.png)
   ///
   /// Category: Communication.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData messageIncoming02 = IconData(0xE88B,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `message-lock-01` icon, Stroke style.
   ///
@@ -19678,16 +19822,24 @@ class SDGAIconsStroke {
   /// ![message-outgoing-01](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/message-outgoing-01.png)
   ///
   /// Category: Communication.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData messageOutgoing01 = IconData(0xE892,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `message-outgoing-02` icon, Stroke style.
   ///
   /// ![message-outgoing-02](https://cdn.jsdelivr.net/gh/FlutterREDF/sdga_icons@main/icons/preview/stroke/message-outgoing-02.png)
   ///
   /// Category: Communication.
+  ///
+  /// Mirrored in right-to-left text, like Flutter's `Icons.arrow_back`.
   static const IconData messageOutgoing02 = IconData(0xE893,
-      fontFamily: 'SDGAIconsStroke', fontPackage: 'sdga_icons');
+      fontFamily: 'SDGAIconsStroke',
+      fontPackage: 'sdga_icons',
+      matchTextDirection: true);
 
   /// The `message-preview-01` icon, Stroke style.
   ///

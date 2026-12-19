@@ -4,7 +4,8 @@
 # as Flutter's Material Icons do. Leave it out when the direction is physical (map turns, gestures, rotation,
 # text-align-left), for media playback (play, next, go-forward-10-sec), when the glyph holds letters, digits or
 # currency signs, or when DGA already has an explicit LTR/RTL pair (left-to-right-list-*, right-to-left-list-*).
-# Material also leaves login/logout and share unmirrored.
+# Unlike Material, login/logout and import/export mirror too: Material's flags for them are inconsistent
+# (input mirrors, output doesn't), and apps were flipping them by hand. Share stays unmirrored.
 #
 # One icon name (as in icons/) per line. tool/generate.py stops if a name here isn't an icon.
 
@@ -64,7 +65,28 @@ square-arrow-down-right
 square-arrow-up-left
 square-arrow-up-right
 
-# Undo and redo
+# Enter and exit: an arrow into or out of a door, file or folder
+file-export
+file-import
+folder-export
+folder-import
+login-01
+login-02
+login-03
+login-circle-01
+login-circle-02
+login-square-01
+login-square-02
+logout-01
+logout-02
+logout-03
+logout-circle-01
+logout-circle-02
+logout-square-01
+logout-square-02
+
+# Undo and redo (and restoring from the bin, same curved arrow)
+delete-put-back
 redo
 redo-02
 redo-03
@@ -72,7 +94,22 @@ undo
 undo-02
 undo-03
 
-# Reply and send
+# Reply, send and receive: mail, messages and calls
+call-incoming-01
+call-incoming-02
+call-incoming-03
+call-incoming-04
+call-outgoing-01
+call-outgoing-02
+call-outgoing-03
+call-outgoing-04
+message-incoming-01
+message-incoming-02
+message-outgoing-01
+message-outgoing-02
+bubble-chat-income
+bubble-chat-outcome
+mail-receive-02
 mail-reply-01
 mail-reply-02
 mail-reply-all-01
@@ -88,7 +125,11 @@ help-square
 message-question
 
 # Text layout: indent, wrap, lists, sort
+check-list
 list-view
+menu-02
+menu-05
+menu-11
 paragraph-bullets-point-01
 paragraph-bullets-point-02
 sorting-04

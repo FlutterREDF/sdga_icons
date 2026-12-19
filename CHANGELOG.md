@@ -1,3 +1,14 @@
+## 1.2.0
+* **New**: 38 more icons mirror in right-to-left text, like the arrows since 1.1.0. If you flip any of these
+  yourself (e.g. with `Transform.flip`), remove that, or they flip twice.
+  * Login, logout, import and export: `login01`–`login03`, `loginCircle01`/`02`, `loginSquare01`/`02`,
+    `logout01`–`logout03`, `logoutCircle01`/`02`, `logoutSquare01`/`02`, `fileExport`, `fileImport`,
+    `folderExport`, `folderImport`. `logout04` (power) and `logout05` (points up) don't change.
+  * Calls and messages: `callIncoming01`–`04`, `callOutgoing01`–`04`, `messageIncoming01`/`02`,
+    `messageOutgoing01`/`02`, `bubbleChatIncome`, `bubbleChatOutcome`, `mailReceive02`.
+  * Lists and short menus: `checkList`, `menu02`, `menu05`, `menu11`.
+  * `deletePutBack` (restore from the bin), like `undo`.
+
 ## 1.1.1
 * **Fix**: The 54 Saudi icons (Saudi Culture, plus Hegra, At-Turaif, Masmak, dallah, mubkhara, nakhlah and khuzama
   in Community Icons) had an arrow's search keywords copied from the DGA Figma file. They now have their own
